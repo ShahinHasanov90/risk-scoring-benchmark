@@ -1,0 +1,22 @@
+[package]
+name = "risk-scoring-benchmark"
+version = "0.1.0"
+edition = "2021"
+authors = ["Shahin Hasanov"]
+description = "Performance benchmarking toolkit for customs risk scoring engines"
+license = "Apache-2.0"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+chrono = { version = "0.4", features = ["serde"] }
+rand = "0.8"
+clap = { version = "4", features = ["derive"] }
+tabled = "0.15"
+
+[dev-dependencies]
+criterion = { version = "0.5", features = ["html_reports"] }
+
+[[bench]]
+name = "scoring_bench"
+harness = false
