@@ -12,7 +12,7 @@ Performance benchmarking framework for customs risk scoring engines. Measures th
 
 - **Synthetic Workload Generation** -- Configurable distributions with anomaly injection, realistic HS codes, countries, and trade values
 - **Reference Risk Scorer** -- Rule-based scoring engine covering price deviation, weight anomaly, first-time entity detection, and route risk assessment
-- **Comprehensive Benchmarking** -- Throughput tests, latency profiling, memory usage tracking, and scaling analysis from 1K to 1M records
+- **Comprehensive Benchmarking** -- Throughput tests, latency profiling, a memory footprint estimate (`size_of`-based: inline struct sizes, heap allocations not counted), and scaling analysis from 1K to 1M records
 - **Workload Profiles** -- Burst, steady-state, ramp-up, and mixed workload patterns
 - **Statistical Analysis** -- Online mean/variance computation, percentile estimation, and histogram generation
 - **Report Generation** -- Markdown and JSON output with latency percentiles, throughput metrics, and comparison tables
@@ -71,16 +71,16 @@ tests/
 
 ## Benchmark Results
 
-Sample output from a steady-state workload of 100K declarations:
+Results not yet reproduced. Earlier figures in this section were removed because they had no recorded hardware, compiler or run details and could not be re-measured.
 
-| Metric            | Value       |
-|-------------------|-------------|
-| Throughput        | 1.2M ops/s  |
-| Latency p50       | 0.83 us     |
-| Latency p95       | 1.47 us     |
-| Latency p99       | 2.91 us     |
-| Memory (peak)     | 48.2 MB     |
-| Scaling (1K-1M)   | Linear      |
+To measure on your machine:
+
+```bash
+cargo bench                       # Criterion micro-benchmarks (benches/scoring_bench.rs)
+make report                       # CLI report: steady workload, 10K records
+```
+
+Numbers will be published here once measured, together with the hardware (CPU model, cores), Rust version, build profile, input size and number of runs.
 
 ## License
 
