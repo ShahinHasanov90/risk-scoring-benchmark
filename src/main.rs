@@ -15,7 +15,7 @@ use workload::WorkloadProfile;
 #[derive(Parser, Debug)]
 #[command(
     name = "risk-scoring-benchmark",
-    about = "Performance benchmarking toolkit for customs risk scoring engines"
+    about = "Performance benchmarking toolkit for risk scoring engines"
 )]
 struct Cli {
     /// Workload profile: burst, steady, ramp-up, mixed

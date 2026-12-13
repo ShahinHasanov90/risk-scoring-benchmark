@@ -6,7 +6,7 @@
 
 ## Overview
 
-Performance benchmarking framework for customs risk scoring engines. Measures throughput, latency percentiles (p50/p95/p99), memory usage, and scaling characteristics. Generates synthetic trade declaration workloads and produces detailed benchmark reports.
+Performance benchmarking framework for risk scoring engines. Measures throughput, latency percentiles (p50/p95/p99), memory usage, and scaling characteristics. Generates synthetic trade declaration workloads and produces detailed benchmark reports.
 
 ## Features
 
@@ -71,16 +71,7 @@ tests/
 
 ## Benchmark Results
 
-Sample output from a steady-state workload of 100K declarations:
-
-| Metric            | Value       |
-|-------------------|-------------|
-| Throughput        | 1.2M ops/s  |
-| Latency p50       | 0.83 us     |
-| Latency p95       | 1.47 us     |
-| Latency p99       | 2.91 us     |
-| Memory (peak)     | 48.2 MB     |
-| Scaling (1K-1M)   | Linear      |
+No published benchmark yet. Generate a report locally with `make report`.
 
 ## License
 

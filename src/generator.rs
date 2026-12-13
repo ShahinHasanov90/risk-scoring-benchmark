@@ -3,7 +3,7 @@ use rand::prelude::*;
 use rand::distributions::WeightedIndex;
 use serde::{Deserialize, Serialize};
 
-/// A synthetic customs trade declaration.
+/// A synthetic trade declaration.
 #[derive(Debug, Clone, Serialize, Deserialize)]
 pub struct Declaration {
     pub id: u64,

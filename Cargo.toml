@@ -3,7 +3,7 @@ name = "risk-scoring-benchmark"
 version = "0.1.0"
 edition = "2021"
 authors = ["Shahin Hasanov"]
-description = "Performance benchmarking toolkit for customs risk scoring engines"
+description = "Performance benchmarking toolkit for risk scoring engines"
 license = "Apache-2.0"
 
 [dependencies]
